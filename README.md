@@ -65,20 +65,3 @@ This section explains each dependency and requirement in plain detail so student
 
 ---
 
-## Step-by-step build plan for students
-
-The rest of the README (see canvas sections) still walks through labs: Express setup, Prisma schema, authentication, products, caching, logging, error handling, tests, and Docker.
-
-At the end, a final lab will show:
-
-1. How to prepare the app for deployment.
-2. Push the project to GitHub.
-3. Connect GitHub repo to Railway.
-4. Configure environment variables (Supabase DB URL, Redis URL, JWT secret, etc.) in Railway.
-5. Deploy and test the live API.
-
----
-
-## Next steps
-
-Open the [Detailed step-by-step build plan (labs)](#detailed-step-by-step-build-plan-labs) to follow the project instructions, ending with Railway deployment.

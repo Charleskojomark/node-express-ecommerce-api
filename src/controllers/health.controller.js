@@ -1,0 +1,8 @@
+ // src/controllers/health.controller.js
+export const healthCheck = async (req, res) => {
+  res.status(200).json({
+    status: 'OK',
+    uptime: process.uptime(),
+    timestamp: new Date().toISOString(),
+  });
+};
